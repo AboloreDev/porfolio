@@ -72,7 +72,7 @@ const MobileMenu = ({ isOpen, onClose }: MobileMenuProps) => {
             ))}
 
             <div className="mt-4 flex flex-col gap-2">
-              <ThemeToggle />
+              {/* <ThemeToggle /> */}
               <Link
                 href="/resume.pdf"
                 className="flex items-center justify-center gap-2 border px-5 py-2 rounded-2xl border-gray-500"

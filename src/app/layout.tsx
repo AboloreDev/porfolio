@@ -5,7 +5,7 @@ import { ThemeProvider } from "next-themes";
 
 export const metadata: Metadata = {
   title: "My Portfolio",
-  description: "Front-End Developer Portfolio",
+  description: "FullStack Developer Portfolio",
 };
 
 export default function RootLayout({

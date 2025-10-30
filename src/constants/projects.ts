@@ -1,7 +1,7 @@
 export const projects = [
   {
     id: 1,
-    title: "Nestora Real Estate",
+    title: "Nestora Real Estate Platform",
     description:
       "A full-stack real estate platform for seamless property discovery, connecting landlord and tenants with filtering, appointment bookings, lease agreements and an escrow based payment system.",
     subDescription: [
@@ -64,20 +64,26 @@ export const projects = [
   },
   {
     id: 4,
-    title: "Lumeo E-Commerce Frontend",
+    title: "Eduverse LMS",
     description:
-      "A clean and responsive ecommerce user interface for product discovery and shopping.",
+      "A full-stack Learning Management System enabling seamless online course creation, learning, and progress tracking.",
     subDescription: [
-      "Designed and developed with React and Tailwind CSS for fast, accessible UX.",
-      "Built a reusable component system and dynamic product card grid.",
+      "Built with Next.js, TypeScript, Prisma, Express, and NeonDB for scalability and performance.",
+      "Features include dynamic course management, lesson tracking, and secure Stripe payments in a fully responsive UI.",
     ],
-    href: "https://lumeo-ecommerce-website.vercel.app/",
-    github: "https://github.com/AboloreDev/Lumeo-Ecommerce-Website",
-    image: "/4.png",
+    href: "https://eduverse-woad.vercel.app/",
+    github: "https://github.com/AboloreDev/eduverse.git",
+    image: "/6.png",
     tags: [
       { id: 1, name: "React", path: "/React.svg" },
       { id: 2, name: "TailwindCSS", path: "/Tailwind CSS.svg" },
-      { id: 3, name: "JavaScript", path: "/JavaScript.svg" },
+      { id: 3, name: "TypeScript", path: "/TypeScript.svg" },
+      { id: 4, name: "NextJs", path: "/Next.js (1).svg" },
+      { id: 5, name: "Nodejs", path: "/Node.js.svg" },
+      { id: 6, name: "Prisma", path: "/prisma.svg" },
+      { id: 7, name: "Redux", path: "/Redux.svg" },
+      { id: 8, name: "Stripe", path: "/stripe.svg" },
+      { id: 9, name: "Express", path: "/express.svg" },
     ],
   },
   {
